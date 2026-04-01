@@ -1,0 +1,44 @@
+Project Overview
+This project is a console-based application that generates different geometric shape patterns using Python.
+The user selects a shape from a menu and provides the required dimensions. The program then displays the selected pattern using characters on the screen.
+
+Features
+Menu-driven program
+Generates multiple shape patterns
+Supports square, rectangle, triangle, pyramid, and circle
+Accepts user input for dimensions
+Uses loops and conditional statements
+Displays patterns dynamically
+
+Problem Statement
+To design and implement a digital-based shape pattern generator that allows the user to display different geometric patterns such as square, rectangle, pyramid, circle, and triangle based on user input.
+
+Objective
+To generate digital shape patterns using Python
+To implement menu-driven programming
+To understand loops and conditional statements
+To apply mathematical logic for pattern generation
+
+Tools Used
+Python 3
+VS Code / IDLE
+
+Description
+This project simulates a digital shape generator where users can choose a shape and input dimensions such as size, height, or radius.
+The program generates patterns using nested loops and displays them in the console.
+
+Algorithm
+Start the program
+Display menu options
+Accept user choice
+Based on choice:
+Square → print square pattern
+Rectangle → print rectangle pattern
+Triangle → print triangle pattern
+Pyramid → print pyramid pattern
+Circle → print circle pattern
+Display output
+Stop the program
+
+Conclusion
+This project demonstrates how Python can be used to create a digital shape pattern generator using loops, conditional statements, and basic mathematical logic.
